@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #4834d4;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.choice {
+    background: #e8e5ff;
+    color: #4834d4;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice:hover {
+    background: #4834d4;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.result-box {
+    background: #f4f3ff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.result-box h2 {
+    color: #4834d4;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.result-box p {
+    color: #555;
+}
+
+.scoreboard {
+    margin: 25px 0;
+}
+
+.scoreboard h2 {
+    color: #333;
+    margin-bottom: 18px;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.scores h3 {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.scores span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #4834d4;
+}
+
+.reset-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.reset-btn:hover {
+    background: #c0392b;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    .choice {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
